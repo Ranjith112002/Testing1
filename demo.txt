@@ -1,1 +1,2 @@
-welcome to git and gitup
+welcome to git and gitup 
+hello world
